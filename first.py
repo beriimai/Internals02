@@ -1,1 +1,1 @@
-print("hii this is mahiiiiii")
+print("hii this is mahii")
